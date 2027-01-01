@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://antek2027.github.io/plumber-web-design/sitemap.xml
